@@ -1,0 +1,61 @@
+================================================================================
+YOLO11n DETECTION COMPARISON REPORT
+PyTorch vs ONNX Runtime
+================================================================================
+
+METADATA
+--------------------------------------------------------------------------------
+Report Generated: 2026-07-03 10:50:03
+Input Image: image.png
+Image Size: 800x466 (width x height)
+
+PERFORMANCE COMPARISON
+--------------------------------------------------------------------------------
+PyTorch Inference Time: 1.2231 seconds
+ONNX Runtime Inference Time: 0.0963 seconds
+Speedup (PyTorch/ONNX): 12.70x
+
+DETECTION COUNTS
+--------------------------------------------------------------------------------
+PyTorch Detections: 5
+ONNX Runtime Detections: 4
+Matched Pairs: 4
+PyTorch Unmatched: 1
+ONNX Unmatched: 0
+
+IOU STATISTICS
+--------------------------------------------------------------------------------
+Average IoU (matched pairs): 0.9608
+Match Rate: 0.8889
+
+MATCHED PAIRS COMPARISON
+--------------------------------------------------------------------------------
+#    Class                PyTorch Conf    ONNX Conf       IoU        BBox Diff (px) 
+--------------------------------------------------------------------------------
+1    giraffe              0.9491          0.8958          0.9810     1.63           
+2    giraffe              0.9451          0.8983          0.9867     0.94           
+3    car                  0.8884          0.8397          0.9680     1.31           
+4    car                  0.8480          0.7204          0.9074     2.08           
+
+UNMATCHED PYTORCH DETECTIONS (only in PyTorch)
+--------------------------------------------------------------------------------
+#    Class                Confidence   BBox (x1,y1,x2,y2)            
+--------------------------------------------------------------------------------
+1    person               0.3070       [315.1, 305.3, 346.1, 331.1]  
+
+UNMATCHED ONNX DETECTIONS (only in ONNX Runtime)
+--------------------------------------------------------------------------------
+#    Class                Confidence   BBox (x1,y1,x2,y2)            
+--------------------------------------------------------------------------------
+No unmatched ONNX detections.
+
+SUMMARY
+--------------------------------------------------------------------------------
+Total comparisons: 5
+Detection agreement: 88.89%
+Average confidence difference: 0.0691
+Average bbox difference: 1.49 pixels
+
+================================================================================
+END OF REPORT
+================================================================================
